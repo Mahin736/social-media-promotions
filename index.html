@@ -1,5 +1,4 @@
-
-index.html
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -7,180 +6,148 @@ index.html
 <title>Social Media Promotion</title>
 
 <style>
-*{
-    box-sizing:border-box;
-    font-family:'Poppins',Arial,sans-serif;
-}
+*{box-sizing:border-box;font-family:'Poppins',Arial,sans-serif}
 body{
-    margin:0;
-    background:linear-gradient(135deg,#8e2de2,#f27121);
-    color:#fff;
-    text-align:center;
+  margin:0;
+  background:linear-gradient(135deg,#6a11cb,#f27121);
+  color:#fff;
+  text-align:center;
 }
-header{
-    padding:40px 20px;
+a{color:#fff;text-decoration:none}
+.container{max-width:1100px;margin:auto;padding:0 16px}
+
+/* HERO */
+.hero{
+  padding:48px 16px 28px;
 }
-header h1{
-    font-size:2.5rem;
+.hero h1{font-size:2.6rem;margin:0 0 8px}
+.hero p{opacity:.95}
+.hero .cta{
+  margin-top:18px;
+  display:flex;gap:12px;justify-content:center;flex-wrap:wrap
 }
+
+/* BUTTONS */
+.btn{
+  display:inline-block;
+  padding:14px 26px;
+  background:#ffd700;
+  color:#000;
+  font-weight:700;
+  border-radius:30px;
+}
+.btn.secondary{
+  background:rgba(0,0,0,.25);
+  color:#fff;border:1px solid rgba(255,255,255,.35)
+}
+
+/* FEATURES */
 .features{
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:15px;
-    margin:25px 0;
+  display:flex;justify-content:center;flex-wrap:wrap;gap:12px;
+  margin:18px 0 28px
 }
 .feature{
-    background:rgba(0,0,0,0.25);
-    padding:14px 18px;
-    border-radius:10px;
-    font-weight:bold;
+  background:rgba(0,0,0,.25);
+  padding:10px 16px;border-radius:10px;font-weight:600
 }
+
+/* TABLE */
+.table-wrap{margin:22px auto}
 table{
-    margin:30px auto;
-    width:100%;
-    max-width:600px;
-    background:rgba(0,0,0,0.3);
-    border-radius:15px;
-    border-collapse:collapse;
-    overflow:hidden;
+  margin:auto;width:100%;max-width:620px;
+  background:rgba(0,0,0,.32);
+  border-radius:16px;border-collapse:collapse;overflow:hidden
 }
-th,td{
-    padding:14px;
-    border-bottom:1px solid rgba(255,255,255,0.2);
-}
-th{
-    background:#6a11cb;
-}
-.service{
-    font-weight:bold;
-}
-.btn{
-    display:inline-block;
-    margin:15px auto;
-    padding:14px 30px;
-    background:#ffd700;
-    color:#000;
-    font-weight:bold;
-    border-radius:30px;
-    text-decoration:none;
-}
-.btn:hover{
-    background:#fff;
-}
+th,td{padding:14px;border-bottom:1px solid rgba(255,255,255,.2)}
+th{background:#5f2c82}
+.service{font-weight:700}
+
+/* PAYMENT */
+.payment{margin:34px 0}
 .payment img{
-    width:220px;
-    border-radius:15px;
-    border:3px solid #fff;
+  width:220px;border-radius:14px;border:3px solid #fff
 }
+.badges{
+  display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px
+}
+.badge{
+  background:rgba(0,0,0,.25);
+  padding:8px 12px;border-radius:999px;font-size:.9rem
+}
+
+/* PROFILE */
 .profile img{
-    width:120px;
-    border-radius:50%;
-    border:3px solid #fff;
+  width:120px;border-radius:50%;border:3px solid #fff
 }
-footer{
-    padding:20px;
-    font-size:0.9rem;
-    opacity:0.9;
-}
+footer{padding:20px;font-size:.9rem;opacity:.9}
+
 @media(max-width:600px){
-    header h1{
-        font-size:2rem;
-    }
+  .hero h1{font-size:2.1rem}
 }
 </style>
 </head>
 
 <body>
 
-<header>
-    <h1>Social Media Promotion</h1>
-    <p>
-        Instagram:
-        <a href="https://instagram.com/sarkar_mahin2010" target="_blank" style="color:#fff;">
-            @sarkar_mahin2010
-        </a>
-    </p>
-</header>
+<div class="hero container">
+  <h1>Grow Your Instagram Fast 🚀</h1>
+  <p>Followers & Likes at best price • Fast delivery • No password required</p>
 
-<div class="features">
-    <div class="feature">⚡ Fast Delivery</div>
-    <div class="feature">✔️ 100% Safe</div>
-    <div class="feature">🏷️ Best Price</div>
+  <div class="cta">
+    <a class="btn" href="https://wa.me/919242760298?text=Hello%20I%20want%20to%20buy%20Instagram%20Followers%20or%20Likes" target="_blank">
+      📲 Order on WhatsApp
+    </a>
+    <a class="btn secondary" href="https://instagram.com/sarkar_mahin2010" target="_blank">
+      📩 Order on Instagram
+    </a>
+  </div>
 </div>
 
+<div class="features container">
+  <div class="feature">⚡ Fast Delivery</div>
+  <div class="feature">✔️ 100% Safe</div>
+  <div class="feature">🔒 No Password</div>
+  <div class="feature">🏷️ Best Price</div>
+</div>
+
+<div class="table-wrap container">
 <table>
-<tr>
-    <th>Service</th>
-    <th>Quantity</th>
-    <th>Price</th>
-</tr>
-<tr>
-    <td class="service">Followers</td>
-    <td>1K</td>
-    <td>₹60</td>
-</tr>
-<tr>
-    <td></td>
-    <td>2K</td>
-    <td>₹100</td>
-</tr>
-<tr>
-    <td></td>
-    <td>5K</td>
-    <td>₹200</td>
-</tr>
-<tr>
-    <td class="service">Likes</td>
-    <td>1K</td>
-    <td>₹30</td>
-</tr>
-<tr>
-    <td></td>
-    <td>2K</td>
-    <td>₹50</td>
-</tr>
-<tr>
-    <td></td>
-    <td>5K</td>
-    <td>₹120</td>
-</tr>
+  <tr><th>Service</th><th>Quantity</th><th>Price</th></tr>
+  <tr><td class="service">Followers</td><td>1K</td><td>₹60</td></tr>
+  <tr><td></td><td>2K</td><td>₹100</td></tr>
+  <tr><td></td><td>5K</td><td>₹200</td></tr>
+  <tr><td class="service">Likes</td><td>1K</td><td>₹30</td></tr>
+  <tr><td></td><td>2K</td><td>₹50</td></tr>
+  <tr><td></td><td>5K</td><td>₹120</td></tr>
 </table>
-
-<!-- PAYMENT -->
-<div class="payment">
-    <h2>💰 Payment Method</h2>
-    <p>UPI – GPay / PhonePe / Paytm</p>
-
-    <!-- IMPORTANT: Google Drive direct image -->
-    <img src="https://drive.google.com/uc?export=view&id=149Qho9vpHWPtyJx9jRKfYwyjOOeP4hxP" alt="UPI QR">
-
-    <p><b>UPI ID:</b> sarkarmahin92@okhdfcbank</p>
 </div>
 
-<a class="btn"
-href="https://wa.me/919242760298?text=Hello%20I%20want%20to%20buy%20Instagram%20Followers%20or%20Likes"
-target="_blank">
-📲 Order on WhatsApp
-</a>
+<div class="payment container">
+  <h2>💰 Pay via UPI</h2>
+  <p>GPay / PhonePe / Paytm</p>
+  <img src="https://drive.google.com/uc?export=view&id=149Qho9vpHWPtyJx9jRKfYwyjOOeP4hxP" alt="UPI QR">
+  <p><b>UPI ID:</b> sarkarmahin92@okhdfcbank</p>
 
-<a class="btn" href="https://instagram.com/sarkar_mahin2010" target="_blank">
-📩 Order on Instagram
-</a>
+  <div class="badges">
+    <div class="badge">Instant Start</div>
+    <div class="badge">24/7 Support</div>
+    <div class="badge">Real-looking</div>
+  </div>
+</div>
 
-<div class="profile">
-    <img src="https://i.imgur.com/tZOvR1j.jpg">
-    <p>
-        Support Owner:
-        <a href="https://instagram.com/sarkar_mahin2010" target="_blank" style="color:#fff;">
-            @sarkar_mahin2010
-        </a>
-    </p>
+<div class="profile container">
+  <img src="https://i.imgur.com/tZOvR1j.jpg" alt="Support Owner">
+  <p>
+    Support Owner:
+    <a href="https://instagram.com/sarkar_mahin2010" target="_blank">
+      @sarkar_mahin2010
+    </a>
+  </p>
 </div>
 
 <footer>
-    © 2024 Social Media Promotion | All Rights Reserved
+  © 2024 Social Media Promotion • All Rights Reserved
 </footer>
 
 </body>
-</html>
+    </html>
